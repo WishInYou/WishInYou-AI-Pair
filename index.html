@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Workshop โดย WishIn.You — พื้นที่ให้คุณกลับมาเชื่อมกับตัวเอง" />
+    <title>WishIn.You Workshop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="WishIn.You home">
+        <img src="assets/wishin-you-logo.jpg" alt="WishIn.You" />
+      </a>
+      <a class="header-link" href="#details">รายละเอียด Workshop</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">WISHIN.YOU PRESENTS</p>
+          <h1>พื้นที่เล็ก ๆ<br />ให้คุณกลับมา<br /><em>ฟังหัวใจตัวเอง</em></h1>
+          <p class="intro">Workshop ที่ชวนคุณหยุดพัก เชื่อมกับความรู้สึก และกลับมาออกแบบชีวิตในแบบที่เป็นคุณ</p>
+          <a class="button" href="#details">ดูรายละเอียด</a>
+          <p class="notice">หน้านี้เป็น Preview — วัน เวลา และลิงก์สมัครกำลังรอยืนยัน</p>
+        </div>
+        <div class="hero-image-wrap">
+          <img class="hero-image" src="assets/workshop-hero.jpg" alt="ภาพประกอบการค้นพบตัวเอง" />
+          <span class="image-note">come back to yourself</span>
+        </div>
+      </section>
+
+      <section class="promise" aria-label="Workshop benefits">
+        <p>pause</p><span>·</span><p>listen</p><span>·</span><p>reconnect</p><span>·</span><p>grow</p>
+      </section>
+
+      <section class="details" id="details">
+        <div>
+          <p class="eyebrow">THE EXPERIENCE</p>
+          <h2>มอบเวลาให้ตัวเอง<br />อย่างอ่อนโยน</h2>
+        </div>
+        <div class="details-copy">
+          <p>เราจะค่อย ๆ สำรวจเสียงข้างใน ผ่านบทสนทนา กิจกรรมสะท้อนความคิด และช่วงเวลาที่ให้คุณได้อยู่กับตัวเองอย่างแท้จริง</p>
+          <ul>
+            <li>กิจกรรมเพื่อเชื่อมกับความรู้สึกและความต้องการของตัวเอง</li>
+            <li>พื้นที่ปลอดภัยสำหรับการทบทวนและแลกเปลี่ยน</li>
+            <li>เครื่องมือเล็ก ๆ ที่นำกลับไปใช้ต่อในชีวิตประจำวันได้</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="info-card" aria-label="Workshop information pending confirmation">
+        <div><span>วันและเวลา</span><strong>กำลังยืนยัน</strong></div>
+        <div><span>สถานที่</span><strong>กำลังยืนยัน</strong></div>
+        <div><span>ค่าเข้าร่วม</span><strong>กำลังยืนยัน</strong></div>
+        <div><span>การสมัคร</span><strong>กำลังยืนยัน</strong></div>
+      </section>
+
+      <section class="cta">
+        <p class="eyebrow">STAY CLOSE</p>
+        <h2>รายละเอียดเต็ม<br />จะมาเร็ว ๆ นี้</h2>
+        <p>ติดตาม WishIn.You บน Instagram, Facebook และ TikTok เพื่อรับข่าวสาร Workshop</p>
+        <a class="button button-light" href="#top">กลับขึ้นด้านบน</a>
+      </section>
+    </main>
+
+    <footer>© <span id="year"></span> WishIn.You · Workshop Preview</footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+</html>
